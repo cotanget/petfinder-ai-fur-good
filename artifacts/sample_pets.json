@@ -1,0 +1,634 @@
+{
+  "state_leagues": [
+    {
+      "state_id": 41326,
+      "state_name": "Selangor",
+      "pet_count": 8714,
+      "cats": 3821,
+      "dogs": 4893,
+      "slow_rate_pct": 24.7,
+      "avg_urgency_pct": 25.7,
+      "fairness_multiplier": 1.1
+    },
+    {
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "pet_count": 3845,
+      "cats": 2158,
+      "dogs": 1687,
+      "slow_rate_pct": 31.0,
+      "avg_urgency_pct": 30.5,
+      "fairness_multiplier": 1.28
+    },
+    {
+      "state_id": 41327,
+      "state_name": "Pulau Pinang",
+      "pet_count": 843,
+      "cats": 232,
+      "dogs": 611,
+      "slow_rate_pct": 35.6,
+      "avg_urgency_pct": 32.5,
+      "fairness_multiplier": 1.63
+    },
+    {
+      "state_id": 41336,
+      "state_name": "Johor",
+      "pet_count": 507,
+      "cats": 229,
+      "dogs": 278,
+      "slow_rate_pct": 26.0,
+      "avg_urgency_pct": 30.5,
+      "fairness_multiplier": 1.62
+    },
+    {
+      "state_id": 41330,
+      "state_name": "Perak",
+      "pet_count": 420,
+      "cats": 92,
+      "dogs": 328,
+      "slow_rate_pct": 33.6,
+      "avg_urgency_pct": 33.6,
+      "fairness_multiplier": 1.79
+    },
+    {
+      "state_id": 41332,
+      "state_name": "Negeri Sembilan",
+      "pet_count": 253,
+      "cats": 111,
+      "dogs": 142,
+      "slow_rate_pct": 42.7,
+      "avg_urgency_pct": 36.7,
+      "fairness_multiplier": 1.85
+    },
+    {
+      "state_id": 41324,
+      "state_name": "Melaka",
+      "pet_count": 137,
+      "cats": 50,
+      "dogs": 87,
+      "slow_rate_pct": 58.4,
+      "avg_urgency_pct": 40.9,
+      "fairness_multiplier": 1.85
+    },
+    {
+      "state_id": 41325,
+      "state_name": "Kedah",
+      "pet_count": 110,
+      "cats": 53,
+      "dogs": 57,
+      "slow_rate_pct": 32.7,
+      "avg_urgency_pct": 28.9,
+      "fairness_multiplier": 1.85
+    }
+  ],
+  "urgent_pets": [
+    {
+      "pet_id": "8016d3648",
+      "name": "Bony",
+      "type": "Dog",
+      "age_months": 4,
+      "breed": "Mixed Breed",
+      "state_id": 41324,
+      "state_name": "Melaka",
+      "vaccinated": 2,
+      "dewormed": 1,
+      "sterilized": 2,
+      "health": 3,
+      "photo_amt": 0,
+      "fee_rm": 100,
+      "urgency_score": 83.0,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "Vet Care & Medicine",
+        "amount_rm": 150
+      },
+      "all_goals": [
+        {
+          "label": "Vet Care & Medicine",
+          "amount_rm": 150
+        },
+        {
+          "label": "Vaccination Shot",
+          "amount_rm": 60
+        },
+        {
+          "label": "Spay / Neuter Care",
+          "amount_rm": 120
+        }
+      ],
+      "description": "I have two dogs, this dog is my Golden Retriever's puppy. It is a mixed breed. Currently suffering from mages but now is undergoing treatment from vet. Want to keep it but received letter from MBMB. So was wondering..."
+    },
+    {
+      "pet_id": "f8619af42",
+      "name": "Iris",
+      "type": "Dog",
+      "age_months": 24,
+      "breed": "Mixed Breed",
+      "state_id": 41332,
+      "state_name": "Negeri Sembilan",
+      "vaccinated": 3,
+      "dewormed": 3,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 1,
+      "fee_rm": 0,
+      "urgency_score": 79.9,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "Iris owner is terminally ill and unable to care for her She is very approachable and caring in nature."
+    },
+    {
+      "pet_id": "eea42fc56",
+      "name": "3 Puppies",
+      "type": "Dog",
+      "age_months": 4,
+      "breed": "Mixed Breed",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 2,
+      "dewormed": 2,
+      "sterilized": 2,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 79.9,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "Vaccination Shot",
+        "amount_rm": 60
+      },
+      "all_goals": [
+        {
+          "label": "Vaccination Shot",
+          "amount_rm": 60
+        },
+        {
+          "label": "Deworming Treatment",
+          "amount_rm": 35
+        },
+        {
+          "label": "Spay / Neuter Care",
+          "amount_rm": 120
+        }
+      ],
+      "description": "Rescued 3 puppies in cheras. Puppies are looking for home... They are beautiful & good. Appreciate if anyone willing to adopt them. Please call Chloe Lim"
+    },
+    {
+      "pet_id": "d36f47834",
+      "name": "Ginger N Kinky",
+      "type": "Dog",
+      "age_months": 22,
+      "breed": "Mixed Breed",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 1,
+      "dewormed": 1,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 78.6,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "Ginger n Kinky were rescued when they were Lil pup.they lived in very sad condition."
+    },
+    {
+      "pet_id": "a90c3dbd7",
+      "name": "Sweet \"Candy\"",
+      "type": "Dog",
+      "age_months": 33,
+      "breed": "Cocker Spaniel",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 1,
+      "dewormed": 1,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 300,
+      "urgency_score": 78.0,
+      "actual_slow_100d": false,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "CANDY is a sweet looking cream-colored female American-English Cocker Spaniel mix."
+    },
+    {
+      "pet_id": "dd056b65a",
+      "name": "SASHA",
+      "type": "Dog",
+      "age_months": 96,
+      "breed": "Pomeranian",
+      "state_id": 41326,
+      "state_name": "Selangor",
+      "vaccinated": 1,
+      "dewormed": 1,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 77.3,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "MY SASHA IS THE MOTHER OF MY OTHER FEMALE DOG, CALLED DOLL. DOLL IS ALSO FOR ADOPT AS I WOULD BE MOVING OUT OF MY HSE AS IS SOLD. I HAVE NO PLACE FOR THEM. THEY ARE VERY ADORABLE & MANJA DOGS."
+    },
+    {
+      "pet_id": "fe481f81c",
+      "name": "Daisy",
+      "type": "Dog",
+      "age_months": 24,
+      "breed": "Mixed Breed",
+      "state_id": 41332,
+      "state_name": "Negeri Sembilan",
+      "vaccinated": 1,
+      "dewormed": 1,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 1,
+      "fee_rm": 0,
+      "urgency_score": 77.1,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "DAISY IS SMART AND LOYAL HER OWNER IS TERMINALLY ILL AND UNABLE TO CARE FOR HER"
+    },
+    {
+      "pet_id": "0fc52b599",
+      "name": "Happy",
+      "type": "Dog",
+      "age_months": 6,
+      "breed": "Mixed Breed",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 2,
+      "dewormed": 2,
+      "sterilized": 2,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 75.9,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "Vaccination Shot",
+        "amount_rm": 60
+      },
+      "all_goals": [
+        {
+          "label": "Vaccination Shot",
+          "amount_rm": 60
+        },
+        {
+          "label": "Deworming Treatment",
+          "amount_rm": 35
+        },
+        {
+          "label": "Spay / Neuter Care",
+          "amount_rm": 120
+        }
+      ],
+      "description": "Happy is a healthy pup. She runs very fast and is very strong."
+    },
+    {
+      "pet_id": "50262523c",
+      "name": "THE FAB-5",
+      "type": "Dog",
+      "age_months": 5,
+      "breed": "Mixed Breed",
+      "state_id": 41327,
+      "state_name": "Pulau Pinang",
+      "vaccinated": 2,
+      "dewormed": 2,
+      "sterilized": 2,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 75.8,
+      "actual_slow_100d": false,
+      "primary_goal": {
+        "label": "Vaccination Shot",
+        "amount_rm": 60
+      },
+      "all_goals": [
+        {
+          "label": "Vaccination Shot",
+          "amount_rm": 60
+        },
+        {
+          "label": "Deworming Treatment",
+          "amount_rm": 35
+        },
+        {
+          "label": "Spay / Neuter Care",
+          "amount_rm": 120
+        }
+      ],
+      "description": "5 PUPPIES RESCUED (MIX GENDER : 1 FEMALE & 4 MALE). AGE ABOUT 5 WEEKS OLD. 3 ALREADY BEEN RESERVED (2 MALES & 1 FEMALE). 2 MALE PUPPIES ARE LOOKING FOR HOME. INTERESTED CAN VIEW THE PUPPIES AT MY FB : OR CAN CONTACT..."
+    },
+    {
+      "pet_id": "13d0266c5",
+      "name": "Tofu",
+      "type": "Dog",
+      "age_months": 36,
+      "breed": "Mixed Breed",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 3,
+      "dewormed": 3,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 74.4,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "This poor doggy came up all broken and sad. She had a few injures, and she was very, very skinny... My friend took her in. Fed her, took her to the vet. They got medicine and now she's brand new. My friend thinks..."
+    },
+    {
+      "pet_id": "fe22cc3da",
+      "name": "Bambi, Trooper, Huggy Bear, Sh",
+      "type": "Dog",
+      "age_months": 12,
+      "breed": "Mixed Breed",
+      "state_id": 41327,
+      "state_name": "Pulau Pinang",
+      "vaccinated": 3,
+      "dewormed": 3,
+      "sterilized": 3,
+      "health": 1,
+      "photo_amt": 1,
+      "fee_rm": 0,
+      "urgency_score": 74.1,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "These 7 dogs are strays on Penang Island, whose home is located beside an International school. They are timid of humans, but not mean or aggressive. Do you have a farm or property for them? Some of them are 6 months..."
+    },
+    {
+      "pet_id": "c7b7dae2f",
+      "name": "Please Give Us Home!",
+      "type": "Cat",
+      "age_months": 3,
+      "breed": "Domestic Short Hair",
+      "state_id": 41326,
+      "state_name": "Selangor",
+      "vaccinated": 2,
+      "dewormed": 2,
+      "sterilized": 2,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 73.1,
+      "actual_slow_100d": false,
+      "primary_goal": {
+        "label": "Vaccination Shot",
+        "amount_rm": 60
+      },
+      "all_goals": [
+        {
+          "label": "Vaccination Shot",
+          "amount_rm": 60
+        },
+        {
+          "label": "Deworming Treatment",
+          "amount_rm": 35
+        },
+        {
+          "label": "Spay / Neuter Care",
+          "amount_rm": 120
+        }
+      ],
+      "description": "Im helping a friend. There are more than 10 kittens and cats who need home asap. They are strays and the kind lady feeds them with balance of KFC chicken that she took every night from the restaurant. Some of them..."
+    },
+    {
+      "pet_id": "cbd0bf6b1",
+      "name": "Lucy",
+      "type": "Dog",
+      "age_months": 24,
+      "breed": "Mixed Breed",
+      "state_id": 41327,
+      "state_name": "Pulau Pinang",
+      "vaccinated": 1,
+      "dewormed": 1,
+      "sterilized": 3,
+      "health": 1,
+      "photo_amt": 1,
+      "fee_rm": 100,
+      "urgency_score": 73.0,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "Lucy is a playfull and sometimes naughty girl but you just have to \"love lucy\"."
+    },
+    {
+      "pet_id": "64f563069",
+      "name": "No Name",
+      "type": "Dog",
+      "age_months": 36,
+      "breed": "Poodle",
+      "state_id": 41324,
+      "state_name": "Melaka",
+      "vaccinated": 1,
+      "dewormed": 3,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 2,
+      "fee_rm": 0,
+      "urgency_score": 73.0,
+      "actual_slow_100d": false,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "female, spayed recently, abandoned by owner, very healthy, currently in melaka mixed breed (poodle and silky??) i can deliver to KL/ klang valley please give her a chance to find a forever home"
+    },
+    {
+      "pet_id": "2ebb5aa64",
+      "name": "Zilla",
+      "type": "Dog",
+      "age_months": 6,
+      "breed": "Mixed Breed",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 1,
+      "dewormed": 1,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 72.7,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "A good follower, tends to follow the master everywhere they go . A sweet dog that mix around easily with children and family members. Highly recommended if anyone is seeking an accompanying partner."
+    },
+    {
+      "pet_id": "debf8e7e9",
+      "name": "Mitang",
+      "type": "Dog",
+      "age_months": 10,
+      "breed": "Chow Chow",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 1,
+      "dewormed": 1,
+      "sterilized": 1,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 5,
+      "urgency_score": 72.7,
+      "actual_slow_100d": false,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "She's a good girl ever since and very protective to her owner me. She's sweet and caring for our cats at home too. I love her as my own daughter ever since. She's a cheer ups in our entire family."
+    },
+    {
+      "pet_id": "3589a8a0d",
+      "name": "Fernando",
+      "type": "Cat",
+      "age_months": 11,
+      "breed": "Domestic Short Hair",
+      "state_id": 41326,
+      "state_name": "Selangor",
+      "vaccinated": 1,
+      "dewormed": 3,
+      "sterilized": 3,
+      "health": 1,
+      "photo_amt": 0,
+      "fee_rm": 0,
+      "urgency_score": 72.7,
+      "actual_slow_100d": true,
+      "primary_goal": {
+        "label": "2 Weeks Shelter Food",
+        "amount_rm": 30
+      },
+      "all_goals": [
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "This is Fernando.He very Charming & friendly.He can be a good friend.."
+    },
+    {
+      "pet_id": "87b715441",
+      "name": "Rooney",
+      "type": "Dog",
+      "age_months": 24,
+      "breed": "Mixed Breed",
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "vaccinated": 3,
+      "dewormed": 3,
+      "sterilized": 3,
+      "health": 2,
+      "photo_amt": 1,
+      "fee_rm": 0,
+      "urgency_score": 71.5,
+      "actual_slow_100d": false,
+      "primary_goal": {
+        "label": "Vet Care & Medicine",
+        "amount_rm": 150
+      },
+      "all_goals": [
+        {
+          "label": "Vet Care & Medicine",
+          "amount_rm": 150
+        },
+        {
+          "label": "2 Weeks Shelter Food",
+          "amount_rm": 30
+        }
+      ],
+      "description": "2 years old male dogs. He is not suitable to be around cats. Very good in catching rats in your house. He is very laid back and calm. Please give him a proper home. I will pay for the vet bills if needed."
+    }
+  ]
+}

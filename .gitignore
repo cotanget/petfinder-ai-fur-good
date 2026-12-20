@@ -1,0 +1,13 @@
+# Raw competition data (download via Kaggle API after accepting competition rules)
+data/
+
+# Secrets & environment files
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

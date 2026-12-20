@@ -1,0 +1,137 @@
+{
+  "urgency_model": {
+    "cv_scheme": "5-Fold StratifiedGroupKFold grouped by RescuerID",
+    "n_rows": 14993,
+    "n_rescuers": 5595,
+    "positive_rate_slow_100d": 0.2799,
+    "models": {
+      "logistic_regression": {
+        "roc_auc": 0.7171,
+        "pr_auc": 0.4842,
+        "brier": 0.1779,
+        "ece": 0.0103,
+        "top20_capture_rate": 0.5198,
+        "top20_lift": 1.857
+      },
+      "random_forest": {
+        "roc_auc": 0.7251,
+        "pr_auc": 0.4934,
+        "brier": 0.1767,
+        "ece": 0.029,
+        "top20_capture_rate": 0.5332,
+        "top20_lift": 1.905
+      },
+      "lightgbm_compact": {
+        "roc_auc": 0.7416,
+        "pr_auc": 0.5125,
+        "brier": 0.1723,
+        "ece": 0.0249,
+        "top20_capture_rate": 0.5527,
+        "top20_lift": 1.974
+      }
+    },
+    "top_features_by_gain": [
+      {
+        "feature": "age_months",
+        "gain": 8693.9
+      },
+      {
+        "feature": "photo_amt",
+        "gain": 3500.8
+      },
+      {
+        "feature": "sterilized_no",
+        "gain": 2638.6
+      },
+      {
+        "feature": "quantity",
+        "gain": 2330.2
+      },
+      {
+        "feature": "type_cat",
+        "gain": 2197.3
+      },
+      {
+        "feature": "desc_len",
+        "gain": 1292.5
+      },
+      {
+        "feature": "fur_length",
+        "gain": 1280.2
+      },
+      {
+        "feature": "is_mixed_breed",
+        "gain": 1258.8
+      },
+      {
+        "feature": "log_age",
+        "gain": 1254.0
+      },
+      {
+        "feature": "maturity_size",
+        "gain": 941.6
+      },
+      {
+        "feature": "state_41326",
+        "gain": 671.4
+      },
+      {
+        "feature": "desc_words",
+        "gain": 564.7
+      }
+    ],
+    "browser_export_max_prob_diff": 1.72e-06
+  },
+  "abuse_detector": {
+    "note": "Synthetic behavioral validation (real clickstream data is not in starter CSV)",
+    "normal_sessions": 1200,
+    "simulated_bot_sessions": 180,
+    "precision": 0.8222,
+    "recall": 0.8222,
+    "f1": 0.8222,
+    "false_positive_rate": 0.0267
+  },
+  "unit_economics": {
+    "fx_myr_per_usd": 4.4,
+    "hosting_usd_per_1k_users": 0.02,
+    "inference_usd_per_1k_users": 0.0,
+    "scenarios_per_1000_users": {
+      "conservative": {
+        "conversion_rate_pct": 1.5,
+        "donors_per_1k_users": 15.0,
+        "avg_donation_rm": 25.0,
+        "gross_raised_rm": 375.0,
+        "gross_raised_usd": 85.23,
+        "infra_cost_usd": 0.02,
+        "payment_fee_rm": 9.38,
+        "net_to_shelters_rm": 365.54,
+        "net_to_shelters_usd": 83.08,
+        "net_margin_to_shelters_pct": 97.48
+      },
+      "base": {
+        "conversion_rate_pct": 3.0,
+        "donors_per_1k_users": 30.0,
+        "avg_donation_rm": 35.0,
+        "gross_raised_rm": 1050.0,
+        "gross_raised_usd": 238.64,
+        "infra_cost_usd": 0.02,
+        "payment_fee_rm": 26.25,
+        "net_to_shelters_rm": 1023.66,
+        "net_to_shelters_usd": 232.65,
+        "net_margin_to_shelters_pct": 97.49
+      },
+      "optimistic": {
+        "conversion_rate_pct": 5.0,
+        "donors_per_1k_users": 50.0,
+        "avg_donation_rm": 45.0,
+        "gross_raised_rm": 2250.0,
+        "gross_raised_usd": 511.36,
+        "infra_cost_usd": 0.02,
+        "payment_fee_rm": 56.25,
+        "net_to_shelters_rm": 2193.66,
+        "net_to_shelters_usd": 498.56,
+        "net_margin_to_shelters_pct": 97.5
+      }
+    }
+  }
+}

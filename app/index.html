@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PawLeague — Community Fundraising for PetFinder.my Shelters</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span>🐾 PawLeague</span>
+        <span class="brand-badge">PetFinder.my AI Fur Good</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#urgent-pets">Urgent Pets</a>
+        <a href="#test-pet">Test New Pet</a>
+        <a href="#impact-math">AI &amp; Cost Math</a>
+      </nav>
+      <div class="active-team-pill" id="headerTeamPill">Team: Selangor</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>Fundraise Together. Push Your Team to #1.</h1>
+        <p>
+          People ignore plain "Donate Now" buttons — but they love helping their community win.
+          Join a friendly team, fund real food &amp; vaccine goals for urgent shelter pets, and watch your group climb the live ranking.
+        </p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="#urgent-pets" class="btn" style="text-decoration:none;">Help an Urgent Pet Now</a>
+          <a href="#test-pet" class="btn btn-outline" style="background:#fff; text-decoration:none;">Test AI on Any New Pet</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span class="num" id="statTotalRaised">RM 0</span>
+          <span class="lbl">Community Raised</span>
+        </div>
+        <div class="stat-box">
+          <span class="num">14,993</span>
+          <span class="lbl">Real PetFinder Pets Studied</span>
+        </div>
+        <div class="stat-box">
+          <span class="num">$0.02</span>
+          <span class="lbl">Hosting + AI Cost / 1k Users</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SMART RIVAL NUDGE -->
+    <div class="nudge-banner" id="rivalNudge">
+      <span id="rivalNudgeText">Loading your team's live gap...</span>
+      <a href="#urgent-pets" class="btn" style="text-decoration:none;">Close the Gap</a>
+    </div>
+
+    <!-- PERMISSION-BASED INTEREST SUGGESTION -->
+    <div class="suggest-banner" id="suggestBanner">
+      <span id="suggestText"></span>
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-secondary" id="acceptSuggestBtn">Switch Team</button>
+        <button class="btn btn-outline" id="dismissSuggestBtn">Keep Current</button>
+      </div>
+    </div>
+
+    <!-- SECTION 1 & 2: PICK TEAM + LIVE LEADERBOARD -->
+    <section class="grid-2" id="leaderboard">
+      <div class="card">
+        <h2>1. Pick or Create Your Team</h2>
+        <p class="sub">Every pledge you make adds points to your team and funds real shelter care.</p>
+
+        <div class="team-group-label">Malaysian State Teams</div>
+        <div class="team-pills" id="stateTeamPills"></div>
+
+        <div class="team-group-label">Pet Lover Teams</div>
+        <div class="team-pills" id="petTeamPills"></div>
+
+        <div class="team-group-label">Or Start a Friendly Group (College, Office, Club)</div>
+        <div class="custom-team-row">
+          <input type="text" id="customTeamInput" maxlength="28" placeholder="e.g., UM Students, KL Runners, Office Crew" />
+          <button class="btn btn-secondary" id="createTeamBtn">Join</button>
+        </div>
+
+        <p class="privacy-note">
+          🔒 <strong>Privacy first:</strong> No hidden tracking cookies. Team suggestions only use clicks inside this page, and you can switch teams anytime.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="toggle-row">
+          <div>
+            <h2>2. Live Community Leaderboard</h2>
+            <p class="sub" style="margin-bottom:0;">Ranked by community donations — toggle Fair Score so smaller states can win too.</p>
+          </div>
+          <div class="mode-tabs">
+            <button class="active" id="modeTotalBtn">Total RM</button>
+            <button id="modeFairBtn">Fair Score</button>
+          </div>
+        </div>
+
+        <div class="lb-list" id="leaderboardList"></div>
+
+        <div class="shield-box">
+          <span class="shield-badge" id="shieldStatus">🛡️ Community Trust Shield: Active (0 spam blocked)</span>
+          <button class="btn btn-outline" id="testBotBtn" style="padding:5px 10px; font-size:0.78rem;">Simulate Bot Spam</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: URGENT PETS -->
+    <section id="urgent-pets">
+      <div class="section-header">
+        <div>
+          <h2>3. Urgent Pets Needing Care Right Now</h2>
+          <p class="sub" style="margin:4px 0 0; color:var(--muted); font-size:0.9rem;">
+            Real PetFinder.my listings ranked by our AI Urgency Model (highest risk of waiting &gt;100 days).
+          </p>
+        </div>
+        <div class="filters">
+          <select id="filterState">
+            <option value="ALL">All States</option>
+          </select>
+          <select id="filterType">
+            <option value="ALL">Dogs &amp; Cats</option>
+            <option value="Cat">Cats Only</option>
+            <option value="Dog">Dogs Only</option>
+          </select>
+        </div>
+      </div>
+      <div class="pet-grid" id="petGrid"></div>
+    </section>
+
+    <!-- SECTION 4: TEST ANY NEW PET (FOR SHELTERS & JUDGES) -->
+    <section class="card" id="test-pet" style="margin-top:30px;">
+      <h2>4. Test AI on Any Brand-New Pet (For Shelters &amp; Judges)</h2>
+      <p class="sub">
+        Enter any new pet below. Our trained 90-tree LightGBM model runs <strong>directly inside your browser</strong> (0 ms server lag, $0.00 API cost) to predict adoption urgency and create a ready-to-share fundraising goal.
+      </p>
+
+      <form id="newPetForm">
+        <div class="form-grid">
+          <div class="field">
+            <label>Pet Name</label>
+            <input type="text" id="fName" value="Milo" required />
+          </div>
+          <div class="field">
+            <label>Pet Type</label>
+            <select id="fType">
+              <option value="1">Dog</option>
+              <option value="2" selected>Cat</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Age (Months)</label>
+            <input type="number" id="fAge" min="0" max="240" value="36" required />
+          </div>
+          <div class="field">
+            <label>State</label>
+            <select id="fState"></select>
+          </div>
+          <div class="field">
+            <label>Vaccinated?</label>
+            <select id="fVacc">
+              <option value="2" selected>No</option>
+              <option value="1">Yes</option>
+              <option value="3">Not Sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Dewormed?</label>
+            <select id="fDeworm">
+              <option value="2" selected>No</option>
+              <option value="1">Yes</option>
+              <option value="3">Not Sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Sterilized?</label>
+            <select id="fSteril">
+              <option value="2" selected>No</option>
+              <option value="1">Yes</option>
+              <option value="3">Not Sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Health</label>
+            <select id="fHealth">
+              <option value="1">Healthy</option>
+              <option value="2" selected>Minor Injury</option>
+              <option value="3">Serious Injury</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Number of Photos</label>
+            <input type="number" id="fPhotos" min="0" max="30" value="1" />
+          </div>
+          <div class="field">
+            <label>Adoption Fee (RM)</label>
+            <input type="number" id="fFee" min="0" max="2000" value="0" />
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:12px;">
+          <label>Short Pet Story / Description</label>
+          <textarea id="fDesc" rows="2">Rescued near a busy road in Melaka. Sweet adult cat who needs vaccination and a safe shelter while waiting for a family.</textarea>
+        </div>
+        <button type="submit" class="btn btn-secondary">Score Pet Urgency Live (In-Browser AI)</button>
+      </form>
+
+      <div class="score-result" id="scoreResult"></div>
+    </section>
+
+    <!-- SECTION 5: AI VALIDATION & UNIT ECONOMICS -->
+    <section class="card" id="impact-math" style="margin-top:26px;">
+      <h2>5. Proof Behind PawLeague: Model Accuracy &amp; Cost Math</h2>
+      <p class="sub">
+        Everything is validated on 14,993 real PetFinder.my pets using 5-fold cross-validation grouped by RescuerID (so no shelter leaks between train and test).
+      </p>
+      <div id="metricsSummaryArea"></div>
+    </section>
+
+    <footer>
+      PawLeague — Built for the <strong>PetFinder.my - AI Fur Good</strong> Kaggle Hackathon.
+      Static web app + in-browser LightGBM inference (zero server inference cost). Pledges in this demo are simulated for judge testing.
+    </footer>
+  </main>
+
+  <!-- SHAREABLE TEAM CARD MODAL -->
+  <div class="modal-backdrop" id="shareModal">
+    <div class="modal">
+      <h2 style="margin:0 0 6px; color:var(--forest);">🎉 Thank You! Your Team Moved Up!</h2>
+      <p id="modalSummary" style="margin:0; font-size:0.9rem; color:var(--muted);"></p>
+      <canvas id="shareCanvas" width="720" height="400"></canvas>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="copyShareBtn">Copy WhatsApp Invite</button>
+        <button class="btn btn-secondary" id="downloadCardBtn">Download Card PNG</button>
+        <button class="btn" id="closeModalBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data_bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
